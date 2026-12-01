@@ -1,7 +1,7 @@
 {
   "seller": "prcdistribution",
-  "updated": "2026-11-30T11:37:37.970Z",
-  "count": 213,
+  "updated": "2026-12-01T02:06:07.017Z",
+  "count": 212,
   "listings": [
     {
       "id": "v1|206729059842|0",
@@ -16,20 +16,6 @@
         "FIXED_PRICE"
       ],
       "listed": "2026-11-26T18:46:58.000Z"
-    },
-    {
-      "id": "v1|206724758911|0",
-      "title": "Ariston Velis WI-FI 80 Unvented Electric Water Heater, Brushed Metal **BOXED**",
-      "price": 345.99,
-      "currency": "GBP",
-      "wasPrice": null,
-      "condition": "New other (see details)",
-      "image": "https://i.ebayimg.com/images/g/bvsAAeSwkIVrBZdy/s-l225.jpg",
-      "url": "https://www.ebay.co.uk/itm/206724758911?hash=item3021c17d7f:g:bvsAAeSwkIVrBZdy",
-      "buyingOptions": [
-        "FIXED_PRICE"
-      ],
-      "listed": "2026-11-24T14:02:44.000Z"
     },
     {
       "id": "v1|206710307785|0",
