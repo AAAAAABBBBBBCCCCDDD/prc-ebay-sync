@@ -1,7 +1,7 @@
 {
   "seller": "prcdistribution",
-  "updated": "2026-12-09T04:48:25.381Z",
-  "count": 210,
+  "updated": "2026-12-09T21:00:53.076Z",
+  "count": 209,
   "listings": [
     {
       "id": "v1|206710307785|0",
@@ -388,21 +388,6 @@
         "BEST_OFFER"
       ],
       "listed": "2026-04-21T16:10:59.000Z"
-    },
-    {
-      "id": "v1|206224105383|0",
-      "title": "Searchlight Sweden II 8 Light Multi Drop Mocha Metal & Amber Glass",
-      "price": 159.95,
-      "currency": "GBP",
-      "wasPrice": null,
-      "condition": "New",
-      "image": "https://i.ebayimg.com/images/g/EVcAAeSwANdp55sq/s-l225.jpg",
-      "url": "https://www.ebay.co.uk/itm/206224105383?hash=item3003ea1fa7:g:EVcAAeSwANdp55sq",
-      "buyingOptions": [
-        "FIXED_PRICE",
-        "BEST_OFFER"
-      ],
-      "listed": "2026-04-21T15:55:32.000Z"
     },
     {
       "id": "v1|206220043226|0",
