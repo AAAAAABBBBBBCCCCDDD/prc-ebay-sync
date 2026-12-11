@@ -1,7 +1,7 @@
 {
   "seller": "prcdistribution",
-  "updated": "2026-12-11T05:53:30.870Z",
-  "count": 209,
+  "updated": "2026-12-11T23:32:44.278Z",
+  "count": 208,
   "listings": [
     {
       "id": "v1|206710307785|0",
@@ -770,21 +770,6 @@
         "BEST_OFFER"
       ],
       "listed": "2025-11-05T18:14:52.000Z"
-    },
-    {
-      "id": "v1|205827765457|0",
-      "title": "Good Food in partnership with Tower GF17015 Air Fryer Free Standing Black",
-      "price": 135.95,
-      "currency": "GBP",
-      "wasPrice": null,
-      "condition": "New",
-      "image": "https://i.ebayimg.com/images/g/bjwAAeSw0PhpCyTL/s-l225.jpg",
-      "url": "https://www.ebay.co.uk/itm/205827765457?hash=item2fec4a74d1:g:bjwAAeSw0PhpCyTL",
-      "buyingOptions": [
-        "FIXED_PRICE",
-        "BEST_OFFER"
-      ],
-      "listed": "2025-11-05T10:22:37.000Z"
     },
     {
       "id": "v1|205827676839|0",
