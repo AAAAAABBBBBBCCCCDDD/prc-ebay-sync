@@ -1,7 +1,7 @@
 {
   "seller": "prcdistribution",
-  "updated": "2026-12-18T18:56:00.644Z",
-  "count": 207,
+  "updated": "2026-12-18T23:43:17.771Z",
+  "count": 208,
   "listings": [
     {
       "id": "v1|206710307785|0",
@@ -1613,6 +1613,21 @@
         "FIXED_PRICE"
       ],
       "listed": "2023-09-29T15:31:53.000Z"
+    },
+    {
+      "id": "v1|204433205909|0",
+      "title": "BARRACUDA DRACO 100 MTB 26\" -COLOUR: BLUE, SIZE: 19\"",
+      "price": 157.99,
+      "currency": "GBP",
+      "wasPrice": null,
+      "condition": "New",
+      "image": "https://i.ebayimg.com/images/g/c8gAAOSwtytkt5l2/s-l225.jpg",
+      "url": "https://www.ebay.co.uk/itm/204433205909?hash=item2f992b2a95:g:c8gAAOSwtytkt5l2",
+      "buyingOptions": [
+        "FIXED_PRICE",
+        "BEST_OFFER"
+      ],
+      "listed": "2023-08-18T17:53:34.000Z"
     },
     {
       "id": "v1|204375612533|0",
