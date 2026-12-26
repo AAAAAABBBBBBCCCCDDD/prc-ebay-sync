@@ -1,7 +1,7 @@
 {
   "seller": "prcdistribution",
-  "updated": "2026-12-26T05:54:35.869Z",
-  "count": 208,
+  "updated": "2026-12-26T13:06:04.371Z",
+  "count": 207,
   "listings": [
     {
       "id": "v1|206710307785|0",
@@ -164,21 +164,6 @@
         "BEST_OFFER"
       ],
       "listed": "2026-08-18T17:05:00.000Z"
-    },
-    {
-      "id": "v1|206494998271|0",
-      "title": "Neff B2CCJ7AK0B N30 Electric Single Oven  Black B2CCJ7AK0B / B3 New ex display",
-      "price": 437.36,
-      "currency": "GBP",
-      "wasPrice": 485.95,
-      "condition": "New other (see details)",
-      "image": "https://i.ebayimg.com/images/g/1oIAAeSws3NqgXay/s-l225.jpg",
-      "url": "https://www.ebay.co.uk/itm/206494998271?hash=item30140f9eff:g:1oIAAeSws3NqgXay",
-      "buyingOptions": [
-        "FIXED_PRICE",
-        "BEST_OFFER"
-      ],
-      "listed": "2026-08-16T08:38:05.000Z"
     },
     {
       "id": "v1|206488118193|0",
