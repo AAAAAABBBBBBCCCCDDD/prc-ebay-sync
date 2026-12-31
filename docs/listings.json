@@ -1,7 +1,7 @@
 {
   "seller": "prcdistribution",
-  "updated": "2026-12-31T09:27:38.654Z",
-  "count": 206,
+  "updated": "2026-12-31T17:54:53.231Z",
+  "count": 207,
   "listings": [
     {
       "id": "v1|206710307785|0",
@@ -2501,6 +2501,21 @@
         "BEST_OFFER"
       ],
       "listed": "2021-05-11T09:52:43.000Z"
+    },
+    {
+      "id": "v1|203328661030|0",
+      "title": "NEW Projectt MUSIC+ MEGA PACK Wireless Headphones, Speaker & PowerBank in BLACK",
+      "price": 25.65,
+      "currency": "GBP",
+      "wasPrice": 28.5,
+      "condition": "New",
+      "image": "https://i.ebayimg.com/images/g/oIYAAOSwn4lg2wEq/s-l225.jpg",
+      "url": "https://www.ebay.co.uk/itm/203328661030?hash=item2f57552626:g:oIYAAOSwn4lg2wEq",
+      "buyingOptions": [
+        "FIXED_PRICE",
+        "BEST_OFFER"
+      ],
+      "listed": "2021-03-31T08:26:51.000Z"
     },
     {
       "id": "v1|203298309896|0",
